@@ -1,0 +1,73 @@
+/* Main container */
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #e9d5ff, #bae6fd);
+  padding: 20px;
+}
+
+/* Auth box with glass effect */
+.auth-box {
+  display: flex;
+  gap: 2rem;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(18px);
+  border-radius: 18px;
+  padding: 40px;
+  width: 100%;
+  max-width: 850px;
+  box-shadow: 0 4px 34px rgba(0,0,0,0.1);
+}
+
+/* Left side (form area) */
+.auth-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* Inputs */
+.auth-input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+/* Submit button */
+.auth-submit {
+  width: 100%;
+  background: black;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+.auth-submit:hover {
+  opacity: 0.8;
+}
+
+/* Right side image */
+.auth-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.auth-right img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
